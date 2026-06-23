@@ -23,7 +23,7 @@ describe('Google Search Test', function () {
     });
 
     it('Berhasil Mengurutkan Produk dari Z ke A', async function () {
-        driver = await new Builder().forBrowser('chrome').build(); // Membuka sesi browser baru
+        driver = await new Builder().forBrowser('chrome').build();
         await driver.get('https://www.saucedemo.com');
 
         let InputUsername = await driver.findElement(By.css('[data-test="username"]'))
